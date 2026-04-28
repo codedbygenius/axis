@@ -1,12 +1,16 @@
-<div align="center">
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
+[screen-capture (5).webm](https://github.com/user-attachments/assets/0b459a30-438b-4beb-a3cd-a38229ff4885)<div align="center">
+   
+
 </div>
 
-# Run and deploy your AI Studio app
+# Run and deploy app
 
 This contains everything you need to run your app locally.
 
-View your app in AI Studio: https://ai.studio/apps/55b928e6-bf56-4c28-bf2b-63bec0a72c14
+
+https://github.com/user-attachments/assets/b98b0ddc-c15d-42c2-885a-68081c66f9b8
+
+
 
 ## Run Locally
 
